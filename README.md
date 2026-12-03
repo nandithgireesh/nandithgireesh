@@ -1,7 +1,8 @@
 # 👋 Hello, I'm Nandith Gireesh
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=AI%2FML+Engineer;B.Tech+Graduate+in+Artificial+Intelligence+%26+Machine+Learning;Python+Developer;Deep+Learning+%26+Computer+Vision+Enthusiast;Building+Real-World+AI+Solutions)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=1000&lines=AI%2FML+Engineer;B.Tech+Graduate+in+Artificial+Intelligence+%26+Machine+Learning;Python+Developer;Deep+Learning+%26+Computer+Vision+Enthusiast;Building+Real-World+AI+Solutions)](https://git.io/typing-svg)
 
 🎓 **B.Tech Graduate** in Artificial Intelligence and Machine Learning
 
