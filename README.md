@@ -1,12 +1,19 @@
 # 👋 Hello, I'm Nandith Gireesh
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=AI+%26+ML+Engineer+%7C+B.Tech+Student;Passionate+about+Machine+Learning%2C+NLP%2C+Computer+Vision;Always+learning%2C+always+building)](https://github.com/DenverCoder1/readme-typing-svg)
-B.Tech graduate in Artificial Intelligence and Machine Learning, passionate about building practical AI solutions and solving real-world problems.
-💼 AI Developer Intern at Zecser Business LLP
-🧠 Passionate about solving real-world problems using AI  
-👁️ Experience with Deep Learning, NLP, and Computer Vision 
+
+🎓 **B.Tech Graduate** in Artificial Intelligence and Machine Learning
+
+💼 **AI Developer Intern** at Zecser Business LLP
+
+🧠 Passionate about solving real-world problems using AI
+
+👁️ Experience with Deep Learning, NLP, and Computer Vision
+
 ⚡ Worked on energy demand forecasting using Temporal Fusion Transformer (TFT)
+
 🚀 Always learning and building AI-powered applications
+
 
 
 ---
